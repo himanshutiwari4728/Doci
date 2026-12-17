@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+streamlit
+requests
+python-docx
+python-multipart
+geonamescache
+ollama
+openai
+anthropic

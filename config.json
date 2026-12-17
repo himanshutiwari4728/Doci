@@ -1,0 +1,25 @@
+{
+ "locations": {
+  "Head Office": ["Human Resources", "Finance", "IT"],
+  "Manufacturing Plant": ["Human Resources", "Procurement"],
+  "Regional Sales Office": ["Finance", "IT"]
+ },
+ "departments": {
+  "Human Resources": {"Leave application": {
+    "fields": ["Employee name", "Employee ID", "Leave type", "From date", "To date", "Reason", "Work handover to"],
+    "rules": ["State leave type and exact dates", "Give the reason", "Name who takes over the work"],
+    "route": ["Employee", "Reporting manager", "HR"]}},
+  "Finance": {"Expense reimbursement": {
+    "fields": ["Employee name", "Employee ID", "Purpose", "Expense items with amounts", "Total amount", "Bills attached"],
+    "rules": ["Itemise every expense", "Total must match the items", "Declare attached bills"],
+    "route": ["Employee", "Manager", "Accounts"]}},
+  "Procurement": {"Purchase requisition": {
+    "fields": ["Requester", "Item and specification", "Quantity", "Estimated cost", "Required by", "Justification", "Budget head"],
+    "rules": ["Give specification and quantity", "Justify the need", "Quote the budget head"],
+    "route": ["Requester", "Department head", "Procurement", "Finance"]}},
+  "IT": {"System access request": {
+    "fields": ["User name", "System", "Access level", "Business reason", "Access duration"],
+    "rules": ["Request minimum access only", "State the duration", "Include a security responsibility declaration"],
+    "route": ["User", "Manager", "IT security"]}}
+ }
+}

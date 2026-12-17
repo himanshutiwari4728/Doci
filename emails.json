@@ -1,0 +1,10 @@
+{
+ "employee": "employee@example.com",
+ "manager_ho": "manager.ho@example.com",
+ "manager_plant": "manager.plant@example.com",
+ "manager_sales": "manager.sales@example.com",
+ "hr": "hr@example.com",
+ "accounts": "accounts@example.com",
+ "procurement": "procurement@example.com",
+ "itsec": "itsec@example.com"
+}
